@@ -1,0 +1,86 @@
+{
+ "title": "THE BANK HEIST REVEAL 🏦",
+ "topic": "A school scandal evolves into a high-stakes digital robbery.",
+ "arc": "The Principal's Files",
+ "part": 28,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 29: THE HIDDEN CULPRIT",
+ "bg_hints": [
+  "city",
+  "working",
+  "satisfying"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "STOP THE CAR [beat] MISTER KAMAL IS NOT GOING TO THE POLICE STATION HE IS HEADING STRAIGHT FOR THE MAIN VAULT AT GLOBAL TRUST!"
+  },
+  {
+   "speaker": "kamal",
+   "emotion": "smug",
+   "text": "You finally solved the equation Nix [beat] but unfortunately for your grade point average you are now an unwilling accomplice to a literal digital robbery."
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "The satellite data isn't just for internet access [beat] he is using it to bounce a signal from the school roof to bypass every security firewall in the city!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "angry",
+   "text": "This is beyond a detention Kamal [beat] you have turned my prestigious institution into a training ground for hackers and I will see you behind bars!"
+  },
+  {
+   "speaker": "kamal",
+   "emotion": "deadpan",
+   "text": "Threaten me all you want Principal Huda [beat] but unless you want the school's entire pension fund to evaporate in sixty seconds I suggest you stay quiet."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "excited",
+   "text": "Riku get on your laptop and try to intercept the signal [beat] if we can just redirect the satellite for five seconds we can freeze his entire transfer!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "shock",
+   "text": "I am trying but he has encrypted the root directory with a password only a math genius would know [beat] Nix the clock is ticking down to zero!"
+  },
+  {
+   "speaker": "bruno",
+   "emotion": "angry",
+   "text": "Move over you nerds [beat] if we cannot hack the computer I am just going to smash the server rack with this fire extinguisher before the money disappears!"
+  },
+  {
+   "speaker": "kamal",
+   "emotion": "smug",
+   "text": "Try it you oversized primate and you will trigger a silent alarm that pins the entire heist on you [beat] I have planned for every single variable today."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "whisper",
+   "text": "Wait a second [beat] the password isn't a complex equation it is the coordinates of the principal's office where this whole mess started weeks ago."
+  },
+  {
+   "speaker": "huda",
+   "emotion": "shock",
+   "text": "He used my office as the key [beat] that means the physical server isn't at the bank it has been hidden under my desk the entire time we were searching!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "Nix look at the screen [beat] someone else just logged in with a master override and they are draining the vault faster than Kamal ever could!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "It is not Kamal and it is not us [beat] there is a third player in this game and they just sent a message saying thanks for the distraction boys!"
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "The bank vault just hit zero [beat] but as the sirens get closer Nix realizes the person behind the screen might be someone they actually trust."
+  }
+ ]
+}
