@@ -1,0 +1,85 @@
+{
+ "title": "THE FAMILY HACKER REVEALED 🕵️",
+ "topic": "suspicion",
+ "arc": "The Principal's Files",
+ "part": 29,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 30: THE GHOST'S MESSAGE",
+ "bg_hints": [
+  "city",
+  "working"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "THE SIRENS AREN'T STOPPING [beat] AND THE BANK'S SECURITY FOOTAGE IS STREAMING LIVE TO EVERY POLICE DASHBOARD!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "shock",
+   "text": "Nix, look at the encryption key on this laptop [beat] it’s a birthday sequence I’ve seen on every one of our family accounts!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Wait [beat] that’s not possible, only someone living in this house would know the password to the principal's secret server."
+  },
+  {
+   "speaker": "tuli",
+   "emotion": "angry",
+   "text": "Stop staring like an idiot and hide the hardware [beat] if Principal Huda finds us here, we’re going to jail for a very long time!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "I told you kids to stay away from my private digital records [beat] but curiosity always leads to a very expensive mistake."
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "The principal isn't just a math genius [beat] he’s the architect of the town's biggest heist and you just became his fall guy."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "whisper",
+   "text": "Look at the internal IP address [beat] it’s coming from inside our own living room while we’re sitting here in the basement!"
+  },
+  {
+   "speaker": "lubna",
+   "emotion": "neutral",
+   "text": "Nix, why are you kids still awake [beat] and why is your Uncle Jamal’s laptop plugged into the master router downstairs?"
+  },
+  {
+   "speaker": "jamal",
+   "emotion": "excited",
+   "text": "Relax everyone, the money is already moving [beat] I’m just cleaning up the principal’s little mess for a very generous fee."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "You’re actually working for Huda? [beat] You stole the school’s tuition fund just to fund your own luxury car collection?"
+  },
+  {
+   "speaker": "jamal",
+   "emotion": "smug",
+   "text": "Business is business [beat] but unfortunately for you little amateurs, the police tracking ends exactly where you are standing right now."
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "The front door just kicked open [beat] and the police aren't asking any questions, they have their tasers drawn and ready!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Uncle Jamal, you set us up [beat] you're wearing a wire and the principal has been listening to every single word we said!"
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "As the handcuffs click shut [beat] Nix sees a notification on the screen from a sender named 'The Ghost' saying 'Check your pocket'."
+  }
+ ]
+}
