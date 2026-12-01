@@ -1,0 +1,85 @@
+{
+ "title": "THE GHOST IN MY POCKET 👻",
+ "topic": "The Principal's hidden files and a mysterious hacker.",
+ "arc": "The Principal's Files",
+ "part": 30,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 31: THE SECRET SERVER",
+ "bg_hints": [
+  "school hallway",
+  "satisfying digital glow"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "STOP MOVING ME [beat] BECAUSE THERE IS SOMETHING IN MY POCKET AND IT IS VIBRATING LIKE A STICK OF TNT!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "Nice try Nix [beat] but your hacking days are over now that the police are here to take those stolen files back from you!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "I am not joking Principal Huda [beat] the Ghost just messaged me and said I need to check it before everything deletes!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "angry",
+   "text": "The only ghost in this room is your future career [beat] Officer, please escort this boy out of my sight immediately!"
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "As the officer reaches for Nix’s pocket [beat] a small holographic projector slides out onto the floor and starts glowing neon blue."
+  },
+  {
+   "speaker": "riku",
+   "emotion": "shock",
+   "text": "Wait a minute [beat] that is not a bomb at all, it is a remote decryption key for the entire school server!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "panic",
+   "text": "Shut that thing off right now [beat] before it accesses the private folders located in my personal administrative cloud drive!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "excited",
+   "text": "I cannot shut it off [beat] the Ghost has locked the controls and it is broadcasting every single file to the hallway screens!"
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "Outside in the hallway [beat] hundreds of students stop in their tracks as the principal’s secret payroll documents begin scrolling across the walls."
+  },
+  {
+   "speaker": "kamal",
+   "emotion": "shock",
+   "text": "Wait [beat] why does this spreadsheet show that the school athletic fund was used to buy a luxury yacht in the Bahamas?"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "panic",
+   "text": "This is obviously a deepfake [beat] Nix is just using his hacker tricks to frame me for something I definitely did not do!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "whisper",
+   "text": "The projection is changing [beat] the Ghost just sent a final message that says 'Look under the Principal's loose floorboard'!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "angry",
+   "text": "Don't you dare touch those floorboards [beat] or I will make sure you never step foot in another school in this city!"
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "shock",
+   "text": "As the officer pries up the wood [beat] he finds a black box with a blinking red light and a label that says 'Property of The Ghost'."
+  }
+ ]
+}
