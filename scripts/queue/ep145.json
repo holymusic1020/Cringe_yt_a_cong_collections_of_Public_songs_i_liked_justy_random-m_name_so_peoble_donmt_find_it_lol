@@ -1,0 +1,81 @@
+{
+ "title": "THE SECRET SERVER EXPOSED 🤫",
+ "topic": "School conspiracy and high-tech mystery",
+ "arc": "The Principal's Files",
+ "part": 31,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 32: PROJECT REWRITE",
+ "bg_hints": [
+  "dark computer lab",
+  "flickering server lights",
+  "locked school hallway"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "DON'T TOUCH THAT WIRE [beat] OR THE WHOLE SCHOOL DATABASE WIPES IN FIVE SECONDS!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "shock",
+   "text": "I've never seen encryption like this before [beat] it's not just a server, it's a remote access node for every phone in the building."
+  },
+  {
+   "speaker": "huda",
+   "emotion": "angry",
+   "text": "Hand over that box immediately, Nix [beat] you have no idea the massive legal fire you are playing with right now."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "smug",
+   "text": "The police are already here, Principal Huda [beat] so why do you look like you're about to pass out and faint?"
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "The red light on the box turns from a blink to a steady, haunting glow [beat] as a cold mechanical voice begins to speak."
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "Wait [beat] it’s bypassing my firewall and broadcasting a live feed of the faculty lounge directly to the main hallway monitors!"
+  },
+  {
+   "speaker": "phupu",
+   "emotion": "shock",
+   "text": "Look at the screen right now! Is that the Math teacher [beat] handing a thick envelope of cash to the janitor in the dark basement?"
+  },
+  {
+   "speaker": "kamal",
+   "emotion": "panic",
+   "text": "This is a total misunderstanding [beat] that money was simply for the annual bake sale supplies and absolutely nothing more!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "The bake sale was over three months ago, Mr. Kamal [beat] and I don't think flour usually comes in those vacuum-sealed plastic bricks."
+  },
+  {
+   "speaker": "riku",
+   "emotion": "shock",
+   "text": "Nix, look at the code scrolling on the side [beat] there's a hidden folder titled 'PROJECT REWRITE' with every single one of our names on it."
+  },
+  {
+   "speaker": "huda",
+   "emotion": "angry",
+   "text": "Step away from that screen immediately [beat] or I will personally ensure that none of you ever set foot in a university again!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "I’m opening the folder anyway [beat] and the first file is a scanned copy of my own birth certificate with a giant 'EXPIRED' stamp on it."
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "As Nix clicks the file [beat] the school sirens begin to wail and every single exit door in the hallway magnetically locks shut."
+  }
+ ]
+}
