@@ -1,0 +1,80 @@
+{
+ "title": "THE SCHOOL IS A CAGE 🏫",
+ "topic": "Part 32: Nix and Riku are trapped in the server room as Principal Huda reveals her true power.",
+ "arc": "The Principal's Files",
+ "part": 32,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 33: THE SECURITY SQUAD",
+ "bg_hints": [
+  "school hallway sirens",
+  "glowing server room cables"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "THE DOORS ARE SEALED AND THE WHOLE BUILDING IS TURNING INTO A GIANT CAGE [beat] RIKU WE HAVE TO GET THIS FILE OUT NOW!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "I'M TRYING BUT THE FIREWALL JUST GREW TEETH [beat] THE ENTIRE SERVER ROOM IS LITERALLY ISOLATING FROM THE MAIN NETWORK AS WE SPEAK!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "DID YOU REALLY THINK A GAMER COUSIN AND A REBELLIOUS STUDENT COULD OUTRUN A SIXTY MILLION DOLLAR SECURITY SYSTEM [beat] NIX?"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "WE KNOW ABOUT THE PROJECT REWRITE DATABASE [beat] YOU AREN'T JUST TRACKING OUR GRADES YOU ARE MONITORING EVERY SINGLE HEARTBEAT IN THIS HALLWAY!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "deadpan",
+   "text": "YOU CALL IT MONITORING [beat] I CALL IT DATA OPTIMIZATION FOR THE FUTURE LEADERS OF THE WORLD UNTIL THEY STEP OUT OF LINE."
+  },
+  {
+   "speaker": "riku",
+   "emotion": "shock",
+   "text": "NIX LOOK AT THE SCREEN [beat] THE FILE ISN'T REWRITING HISTORY IT IS ACTIVELY REWRITING THE SCHOOL’S EMERGENCY VENTILATION PROTOCOLS!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "SHE ISN'T TRYING TO HIDE THE TRUTH ANYMORE [beat] SHE IS TRYING TO ERASE THE ONLY TWO PEOPLE WHO HAVE EVER ACTUALLY SEEN IT!"
+  },
+  {
+   "speaker": "kamal",
+   "emotion": "angry",
+   "text": "YOU BOTH HAVE HAD TOO MUCH ACCESS FOR YOUR OWN GOOD [beat] STEP AWAY FROM THE TERMINAL BEFORE THE REWRITE COMPLETES ITS FINAL CYCLE!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "whisper",
+   "text": "RIKU IF I PLUG THIS DRIVE IN NOW THE ENTIRE SYSTEM MIGHT CRASH [beat] BUT IT MIGHT ALSO TAKE EVERY PIECE OF EVIDENCE WITH IT."
+  },
+  {
+   "speaker": "riku",
+   "emotion": "excited",
+   "text": "JUST DO IT NIX BECAUSE THE VENTS ARE ALREADY CLOSING AND WE ARE RUNNING OUT OF BREATHABLE AIR [beat] PRESS THE BUTTON!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "IT IS TOO LATE FOR HEROICS WHEN THE CODE HAS ALREADY CONSUMED THE LOCKS [beat] PREPARE FOR THE REWRITE TO BEGIN ON YOU FIRST."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "THE SCREEN ISN'T TURNING OFF [beat] IT IS SCANNING OUR RETINAS AND THE DOORS BEHIND US ARE FINALLY STARTING TO SLOWLY SLIDE OPEN!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "THAT ISN'T AN EXIT [beat] THAT IS THE PRINCIPAL'S PRIVATE SECURITY SQUAD AND THEY CERTAINLY ARE NOT CARRYING DETENTION SLIPS THIS TIME."
+  }
+ ]
+}
