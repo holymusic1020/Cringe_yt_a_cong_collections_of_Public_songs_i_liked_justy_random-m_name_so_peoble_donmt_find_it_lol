@@ -1,0 +1,85 @@
+{
+ "title": "MY UNCLE IS A SPY? 🕵️‍♂️",
+ "topic": "school mystery and family betrayal",
+ "arc": "The Principal's Files",
+ "part": 34,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 35: THE UNCLE'S BETRAYAL",
+ "bg_hints": [
+  "dim school basement",
+  "flickering fluorescent lights"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "HEY! [beat] Why are we all lying on the freezing basement floor like a bunch of discarded mannequins?!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "Oh [beat] looks like the memory wipe didn't stick as well as I planned for you [beat] you annoying little brat."
+  },
+  {
+   "speaker": "joy",
+   "emotion": "shock",
+   "text": "Wait [beat] my head is spinning like a broken record [beat] Nix, did she just say memory wipe or am I hallucinating?"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "deadpan",
+   "text": "It doesn't matter what you remember [beat] because you are currently standing inside the central processing unit of your entire future."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "The central processing unit? [beat] Huda, these aren't just student files [beat] these are live trackers for every kid in the city!"
+  },
+  {
+   "speaker": "bruno",
+   "emotion": "angry",
+   "text": "I knew you were a creep [beat] but tracking our every move outside of school is a total violation [beat] you're finished!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "Finished? [beat] Bruno, I literally have a remote control for your grades [beat] and your scholarship just turned into a rejection letter."
+  },
+  {
+   "speaker": "ding",
+   "emotion": "shock",
+   "text": "Guys [beat] look at this massive screen behind the server rack [beat] it’s showing a live feed of Nix’s living room right now!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "What?! [beat] My mom and sister are just sitting there having dinner [beat] why are you watching my family, you absolute psycho?!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "whisper",
+   "text": "Because the school isn't just a building [beat] it's a social experiment [beat] and your family is the control group."
+  },
+  {
+   "speaker": "joy",
+   "emotion": "angry",
+   "text": "You are insane [beat] we're calling the police right now [beat] nobody gets away with turning a school into a spy lab!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "Go ahead and call them [beat] but you might want to check who is actually driving the patrol car heading to your house [beat] Nix."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Wait [beat] that's not a police officer [beat] Uncle Jamal?! [beat] Why is he wearing a tactical uniform and a headset?"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "deadpan",
+   "text": "Welcome to the family business [beat] Nix [beat] the secret in the basement is that you were never really a student here."
+  }
+ ]
+}
