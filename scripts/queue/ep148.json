@@ -1,0 +1,81 @@
+{
+ "title": "PRISON SCHOOL LOCKDOWN 🏫",
+ "topic": "School conspiracy and suspense",
+ "arc": "The Principal's Files",
+ "part": 33,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 34: THE BASEMENT SECRET",
+ "bg_hints": [
+  "school",
+  "satisfying",
+  "city"
+ ],
+ "lines": [
+  {
+   "speaker": "joy",
+   "emotion": "shock",
+   "text": "THEY ARE NOT JUST GUARDS [beat] THEY ARE WEARING BIOMETRIC SCANNERS AND THEY HAVE COMPLETELY SEALED THE LOCKER ROOM EXITS!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "Huda has gone [beat] absolutely insane because there is no way a school budget covers professional tactical gear and private mercenaries."
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "You should have left the cabinet alone Nix [beat] but now you have seen the files and my security team cannot let you walk out with those secrets."
+  },
+  {
+   "speaker": "riku",
+   "emotion": "excited",
+   "text": "I am trying to bypass the electronic door lock [beat] but this system is encrypted with a military-grade firewall that I have never seen before!"
+  },
+  {
+   "speaker": "ding",
+   "emotion": "shock",
+   "text": "Look at their patches [beat] those are not school logos [beat] those are the emblems from the tech corporation that Dad used to work for."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "You are selling our student data to them [beat] aren't you Huda? That is why the files had all our DNA profiles and home addresses listed."
+  },
+  {
+   "speaker": "huda",
+   "emotion": "deadpan",
+   "text": "It is called a partnership Nix [beat] and your DNA is the most valuable asset in this entire building so please do not make this difficult."
+  },
+  {
+   "speaker": "bruno",
+   "emotion": "angry",
+   "text": "The Principal promised me a clean record if I helped her catch you [beat] so stay down and give me the flash drive right now!"
+  },
+  {
+   "speaker": "joy",
+   "emotion": "panic",
+   "text": "Bruno is blocking the only vent [beat] we are literally trapped in here like lab rats while the squad closes in from the hallway!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "whisper",
+   "text": "I found a backdoor in the code [beat] if I can just trigger the fire alarm it might override the security lock for exactly five seconds."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Do it now Riku [beat] but wait [beat] why is the hallway filling with white smoke? This is not a fire alarm [beat] it is a knockout gas!"
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "The principal's files were never just paper [beat] they were blueprints for a future that Nix and his friends were never meant to see."
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "Sweet dreams everyone [beat] when you wake up [beat] you will not remember a single thing about the files or the secret in the basement."
+  }
+ ]
+}
