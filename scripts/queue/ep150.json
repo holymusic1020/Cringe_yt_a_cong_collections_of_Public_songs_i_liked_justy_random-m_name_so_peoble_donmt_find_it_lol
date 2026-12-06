@@ -1,0 +1,81 @@
+{
+ "title": "MY FAMILY IS A LIE? 🕵️‍♂️",
+ "topic": "Nix discovers his entire school life was a secret agent training simulation led by his family.",
+ "arc": "The Principal's Files",
+ "part": 35,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 36: THE EMERGENCY EXIT",
+ "bg_hints": [
+  "school",
+  "working",
+  "city"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "WHAT DO YOU MEAN I WAS NEVER A STUDENT HERE [beat] I HAVE LITERALLY SPENT THREE YEARS OF MY LIFE SUFFERING THROUGH DETENTION!"
+  },
+  {
+   "speaker": "jamal",
+   "emotion": "smug",
+   "text": "Detention was just a cover [beat] Nix, it was the only way we could get you into the basement lab without your friends asking questions."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "So you are telling me that Principal Huda is actually my boss [beat] and my math teacher is probably some kind of high-tech weapons expert?"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "deadpan",
+   "text": "Exactly [beat] and your Uncle Jamal here is the one who bankrolls the entire operation through that fake textile company you always visit."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "This is insane [beat] if my mom is a secret agent, then why does she spend four hours a day arguing with the neighbors about their grass?"
+  },
+  {
+   "speaker": "jamal",
+   "emotion": "neutral",
+   "text": "That is called deep-cover surveillance [beat] Nix, and she is currently tracking a rogue operative who just happens to be your best friend."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "You mean Joy? [beat] There is no way Joy is a spy, she can not even remember to bring a pencil to class half the time!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "That is exactly what she wants you to think [beat] while she was borrowing your pencils, she was actually cloning your fingerprints!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "I need to get out of here right now [beat] this is way too much for me to handle before I have even had my lunch break!"
+  },
+  {
+   "speaker": "jamal",
+   "emotion": "angry",
+   "text": "Sit down Nix [beat] the doors are pressurized and you will not be leaving until you tell us where you hid the master decryption key."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "whisper",
+   "text": "I do not know anything about a key! [beat] I thought that silver thumb drive in my pocket was just for my history project on the Vikings!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "shock",
+   "text": "If you have the drive [beat] then why is the security alarm going off and why is there a drone hovering right outside the window?"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "Someone is tracking the signal [beat] Uncle Jamal, get down! The window is about to shatter and I do not think that is a friendly drone!"
+  }
+ ]
+}
