@@ -1,0 +1,86 @@
+{
+ "title": "THE EMERGENCY EXIT 🚁",
+ "topic": "family conspiracy",
+ "arc": "The Principal's Files",
+ "part": 36,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 37: THE SCHOOL BUNKER",
+ "bg_hints": [
+  "shattering glass",
+  "heavy machinery",
+  "city sirens"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "DUCK DOWN UNDER THE TABLE [beat] UNCLE JAMAL, THE DRONE IS FIRING SOMETHING AT US AND THE WINDOW IS ABOUT TO EXPLODE!"
+  },
+  {
+   "speaker": "jamal",
+   "emotion": "shock",
+   "text": "Nix, stay low and do not move [beat] that is not just a drone, that is a high-grade military scanner trying to ping the hard drive!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "I am losing the firewall connection [beat] they are overriding my laptop from a satellite and the battery is getting dangerously hot to the touch!"
+  },
+  {
+   "speaker": "rafiq",
+   "emotion": "angry",
+   "text": "Lubna, get the girls into the hallway [beat] we cannot let them see Milli or they will realize she is the one in the principal's secret photograph!"
+  },
+  {
+   "speaker": "lubna",
+   "emotion": "shock",
+   "text": "I told you that principal was hiding something dark [beat] but I never expected them to send a tactical team to our front lawn!"
+  },
+  {
+   "speaker": "tuli",
+   "emotion": "panic",
+   "text": "The glass is everywhere [beat] look at the red laser pointer on the wall, it is moving toward Nix's head, we have to get out of here!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "excited",
+   "text": "The emergency exit behind the bookshelf is our only hope [beat] Jamal, tell me you still have the override key for the basement tunnel!"
+  },
+  {
+   "speaker": "jamal",
+   "emotion": "smug",
+   "text": "The key is gone [beat] someone must have swapped it while I was at the bank, but I can jump-start the locking mechanism with this copper wire!"
+  },
+  {
+   "speaker": "phupu",
+   "emotion": "whisper",
+   "text": "I knew something was wrong when I saw the principal talking to the gardener [beat] they were planting trackers in the flower beds all along!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "angry",
+   "text": "Nix, do not even try to reach that bookshelf [beat] I know exactly where the emergency exit leads and my men are already waiting at the bottom!"
+  },
+  {
+   "speaker": "milli",
+   "emotion": "shock",
+   "text": "Nix, why is the floor vibrating [beat] it feels like there is something huge moving underneath the house, and it is coming up for us!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "It is a hydraulic lift [beat] the entire living room is being isolated from the foundation, they are literally lifting the house out of the neighborhood!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "The cables are snapping and we are hovering thirty feet in the air [beat] Jamal, forget the key, we have to jump before the floor drops!"
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "Nix lunged for the dark opening behind the shelf [beat] just as the principal stepped through the broken window and the last cable snapped."
+  }
+ ]
+}
