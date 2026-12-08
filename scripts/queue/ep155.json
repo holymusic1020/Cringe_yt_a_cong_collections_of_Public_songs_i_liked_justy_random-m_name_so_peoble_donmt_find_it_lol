@@ -1,0 +1,85 @@
+{
+ "title": "THE UNEXPECTED ACCOMPLICE REVEALED! 🔍",
+ "topic": "School corruption and family secrets",
+ "arc": "The Principal's Files",
+ "part": 38,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 39: DAD'S SECRET",
+ "bg_hints": [
+  "dark school office",
+  "rustling paper sounds"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "MIRA! STOP RIGHT THERE AND TELL ME WHY YOU HAVE THE PRINCIPAL'S MASTER LEDGER IN YOUR HANDS!"
+  },
+  {
+   "speaker": "mira",
+   "emotion": "panic",
+   "text": "Keep your voice down, Nix, [beat] or you’re going to get us both expelled before I can even explain why I have this."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "You’re the one stealing records while the school is on lockdown, [beat] so don't you dare try to act like the victim here."
+  },
+  {
+   "speaker": "mira",
+   "emotion": "sad",
+   "text": "I’m not stealing them, I’m trying to delete the proof that my scholarship was actually a bribe [beat] from my family."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Wait, so the perfect student image was just a lie funded by Uncle Jamal [beat] to keep you at the top of the class?"
+  },
+  {
+   "speaker": "mira",
+   "emotion": "panic",
+   "text": "It’s much worse than that, Nix, because if the principal finds out I have this ledger, [beat] he’ll ruin my reputation forever."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "sad",
+   "text": "I can't believe I actually liked you, [beat] but now I see you’re just another part of the corruption in this school."
+  },
+  {
+   "speaker": "mira",
+   "emotion": "angry",
+   "text": "You have no idea what’s at stake, [beat] because this ledger contains every single bribe paid by every parent in this room."
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "The tension in the tiny room is thick enough to cut with a knife [beat] as the truth finally begins to unravel."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "Give me that book right now, Mira, [beat] or I’m calling the principal and telling him exactly where his files went."
+  },
+  {
+   "speaker": "mira",
+   "emotion": "smug",
+   "text": "If you take one more step towards me, Nix, [beat] I’ll tell everyone that you were the one who broke into the server room."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "You wouldn't dare lie about me like that, [beat] especially since I’m the only one who can actually help you get out of this."
+  },
+  {
+   "speaker": "mira",
+   "emotion": "smug",
+   "text": "Look at the last page of the ledger, Nix, [beat] and tell me if you still think you're the hero of this story."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Oh my god, [beat] why is my father Rafiq’s signature on the bottom of this list of illegal school payments?"
+  }
+ ]
+}
