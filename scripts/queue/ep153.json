@@ -1,0 +1,80 @@
+{
+ "title": "TRAPPED IN THE SCHOOL SECRETS 🏫",
+ "topic": "suspicion",
+ "arc": "The Principal's Files",
+ "part": 37,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 38: THE SECRET ACCOMPLICE",
+ "bg_hints": [
+  "dark school basement",
+  "concrete bunker walls"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "GET BACK [beat] because I am literally sliding down a concrete chute into a room filled with flickering monitors and dusty filing cabinets!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "Nix, do not touch the red wire [beat] because that bunker was wired with a silent alarm that alerts the entire faculty board immediately!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "It’s too late for that, Riku, I can hear Huda’s heavy breathing [beat] through the ventilation grate right above my head!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "You’ve stumbled into the heart of this institution [beat] and unfortunately for you, there are no hall passes that can get you out of this mess."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Riku, there’s a massive glass jar on the shelf [beat] and it’s filled with all the confiscated phones from the last ten years of students!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "excited",
+   "text": "Forget the phones and look for the master server [beat] because if you can upload those files, Huda’s secret empire will crumble by morning!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "I found a terminal but it’s asking for a biometric scan [beat] and there is a photo of me already pre-loaded into the facial recognition system!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "angry",
+   "text": "The bunker knows its next resident [beat] and I think you'll find the accommodations quite permanent once I weld that hatch shut for good."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "The floor is vibrating [beat] and I think I just realized that this isn't just a bunker, it’s a giant trash compactor for school evidence!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "Nix, you have exactly sixty seconds to find the override switch [beat] before the walls start closing in and turn you into a pancake!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "excited",
+   "text": "I’m punching the screen but nothing is happening [beat] until a secret door behind the confiscated phones suddenly swings wide open!"
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "Nix dove through the gap [beat] just as the steel walls of the bunker groaned and began their slow, crushing march toward the center."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Wait, someone is already hiding in this secondary room [beat] and they’re holding the principal's missing master ledger right in their hands!"
+  }
+ ]
+}
