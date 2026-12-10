@@ -1,0 +1,80 @@
+{
+ "title": "Dad's Secret is Darker Than We Thought 📁",
+ "topic": "Suspicion",
+ "arc": "The Principal's Files",
+ "part": 39,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 40: MOM'S BETRAYAL",
+ "bg_hints": [
+  "working",
+  "city"
+ ],
+ "lines": [
+  {
+   "speaker": "joy",
+   "emotion": "shock",
+   "text": "Nix, your dad didn't just sign those papers, [beat] he’s the one who’s been funding the principal’s secret luxury vacations for years!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "Keep your voice down before my mom hears us, [beat] if this list is real, my entire life has been built on a mountain of dirty bribes."
+  },
+  {
+   "speaker": "joy",
+   "emotion": "excited",
+   "text": "Look at the dates on these transfers, [beat] every single time you failed a math test, a huge payment was made to Huda’s private account."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "sad",
+   "text": "I thought I was finally getting better at school, [beat] but it turns out Rafiq was just buying my grades to keep the family reputation perfect."
+  },
+  {
+   "speaker": "rafiq",
+   "emotion": "angry",
+   "text": "What exactly are you doing with those files in my home office, [beat] and why are you looking at things that definitely don't concern you?"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Dad, I found the ledger from the school basement, [beat] tell me you didn't actually pay Principal Huda to fix my midterm results!"
+  },
+  {
+   "speaker": "rafiq",
+   "emotion": "deadpan",
+   "text": "You have no idea how the real world works, Nix, [beat] I did what was necessary to ensure your future wasn't ruined by your own laziness."
+  },
+  {
+   "speaker": "joy",
+   "emotion": "whisper",
+   "text": "Nix, don't look now, but there’s another name on the second page [beat] and it’s someone we both know very well."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "Is that... [beat] why is Jamal’s name listed as the primary guarantor for these illegal transactions between the school and the firm?"
+  },
+  {
+   "speaker": "rafiq",
+   "emotion": "smug",
+   "text": "Your Uncle Jamal is a businessman, [beat] he understands that sometimes you have to grease the wheels to get the results you want."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "This isn't just about grades anymore, [beat] this is money laundering hidden inside a school budget and I'm going to the police right now!"
+  },
+  {
+   "speaker": "rafiq",
+   "emotion": "smug",
+   "text": "Go ahead and try, [beat] but remember that if I go down, this whole house and your college fund disappear along with me."
+  },
+  {
+   "speaker": "joy",
+   "emotion": "shock",
+   "text": "Wait, Nix, look at the very last entry on the list, [beat] it says the final payment was authorized by... your mom?"
+  }
+ ]
+}
