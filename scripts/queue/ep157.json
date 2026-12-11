@@ -1,0 +1,85 @@
+{
+ "title": "Mom’s Betrayal is Finally Exposed! 📁",
+ "topic": "Family Suspicion",
+ "arc": "The Principal's Files",
+ "part": 40,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 41: THE POLICE ARRIVE",
+ "bg_hints": [
+  "empty school hallway",
+  "locked principal office"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "MOM, EXPLAIN WHY YOU ARE THE ONE [beat] PAYING THE PRINCIPAL TO RUIN MY LIFE!"
+  },
+  {
+   "speaker": "lubna",
+   "emotion": "panic",
+   "text": "Nix, give me that folder right now [beat] you have no idea the kind of danger you are putting this family in!"
+  },
+  {
+   "speaker": "rafiq",
+   "emotion": "shock",
+   "text": "I can't believe this, Lubna, all these years I thought the school was harassing us [beat] but you were the one funding them?"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "It’s not just a few payments, Dad, look at this [beat] she’s been signing off on every single disciplinary report against me!"
+  },
+  {
+   "speaker": "lubna",
+   "emotion": "whisper",
+   "text": "I had to do it to keep them quiet [beat] about what you did at your old school, Nix, I was trying to save your future."
+  },
+  {
+   "speaker": "tuli",
+   "emotion": "shock",
+   "text": "Wait, so the reason we lost our old house [beat] wasn't because of a bad investment, it was because Mom was being blackmailed?"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "It’s not blackmail if the parent is a willing participant [beat] in keeping her son's criminal record buried, is it?"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "You’re a parasite, Huda, and my mom is a liar [beat] who thinks she can buy a clean slate with dirty money!"
+  },
+  {
+   "speaker": "lubna",
+   "emotion": "panic",
+   "text": "Nix, please, I didn't have a choice [beat] because your Uncle Jamal told me he would cut us off if the truth ever got out!"
+  },
+  {
+   "speaker": "jamal",
+   "emotion": "smug",
+   "text": "Don't blame me for your weakness, Lubna [beat] I simply pointed out that our family name is worth more than your son's ego."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "sad",
+   "text": "So my own family treats me like a liability [beat] that needs to be paid off just to keep the neighbors from whispering?"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "deadpan",
+   "text": "It’s worse than that, Nix, because your mother [beat] actually signed a contract giving me full control over your graduation."
+  },
+  {
+   "speaker": "lubna",
+   "emotion": "sad",
+   "text": "I only did it because I love you [beat] and I thought if I could just get you through high school, we could finally be free."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "I'm done with your lies, Mom, I'm taking this evidence [beat] straight to the police station right now!"
+  }
+ ]
+}
