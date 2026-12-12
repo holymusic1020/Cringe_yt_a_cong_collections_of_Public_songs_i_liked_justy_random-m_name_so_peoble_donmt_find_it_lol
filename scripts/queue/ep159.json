@@ -1,0 +1,80 @@
+{
+ "title": "The Police Are Here to Take You Away! 🚔",
+ "topic": "family betrayal",
+ "arc": "The Principal's Files",
+ "part": 41,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 42: THE ARREST",
+ "bg_hints": [
+  "city",
+  "satisfying"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "PUT THE FILES DOWN MOM [beat] THE COPS ARE LITERALLY IN THE DRIVEWAY RIGHT NOW!"
+  },
+  {
+   "speaker": "lubna",
+   "emotion": "smug",
+   "text": "You think those papers prove anything [beat] you're just a delusional child who doesn't understand how this world works."
+  },
+  {
+   "speaker": "rafiq",
+   "emotion": "panic",
+   "text": "Lubna [beat] the sirens are getting louder and I saw Uncle Jamal talking to the detectives outside five minutes ago."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "I'm not backing down this time [beat] because these files show exactly how much money you stole from the school's renovation fund."
+  },
+  {
+   "speaker": "phupu",
+   "emotion": "smug",
+   "text": "I knew those designer bags didn't come from a teacher's salary [beat] the whole neighborhood is watching you get handcuffed today!"
+  },
+  {
+   "speaker": "lubna",
+   "emotion": "angry",
+   "text": "Shut up Phupu [beat] Nix, if you hand over that folder right now, I promise we can forget this whole thing ever happened."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "It's too late for promises Mom [beat] you spent years framing the Principal for your own crimes while we lived in fear."
+  },
+  {
+   "speaker": "rafiq",
+   "emotion": "sad",
+   "text": "I can't believe I stayed married to a criminal [beat] Nix, give the evidence to the officer at the front door immediately."
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "The tension in the room is suffocating [beat] as the blue and red lights flash through the living room windows like a nightmare."
+  },
+  {
+   "speaker": "lubna",
+   "emotion": "whisper",
+   "text": "Wait [beat] Nix, look at the last page of that file before you destroy our entire family's reputation forever!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "What are you talking about [beat] wait, why is my name listed here as the primary beneficiary of the stolen account?"
+  },
+  {
+   "speaker": "phupu",
+   "emotion": "shock",
+   "text": "Oh my god [beat] she didn't just steal the money, she did it all under her own son's social security number!"
+  },
+  {
+   "speaker": "lubna",
+   "emotion": "smug",
+   "text": "If I go down [beat] you go down with me Nix, so choose your next move very carefully before they step inside."
+  }
+ ]
+}
