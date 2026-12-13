@@ -1,0 +1,81 @@
+{
+ "title": "HANDCUFFS IN THE HALLWAY 🚔",
+ "topic": "The school arrest drama intensifies as the principal tries to frame Nix.",
+ "arc": "The Principal's Files",
+ "part": 42,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 43: THE EVIDENCE LEAK",
+ "bg_hints": [
+  "school office",
+  "police sirens",
+  "flickering lights"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Stop! You're telling me you’ll drag me down to prison just [beat] to cover up your own illegal school budget transfers?"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "angry",
+   "text": "I told you Nix, I’m not losing my pension because of some [beat] stupid student prank, so you better start lying to them right now!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "But those files prove you were taking bribes from the cafeteria vendors [beat] and everyone in this building is about to see the evidence!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "The evidence is currently sitting on a thumb drive in my pocket [beat] and your fingerprints are the only ones all over my keyboard, you little brat."
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "The principal's plan is perfect, but she forgot one tiny [beat] detail about how Nix spends his time in the computer lab after hours."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "whisper",
+   "text": "If I scream right now, the entire hallway will hear [beat] what you did to the scholarship fund, and no amount of lying will save you then."
+  },
+  {
+   "speaker": "huda",
+   "emotion": "shock",
+   "text": "You wouldn't dare ruin your own future just to see me fall [beat] because you'll be heading to the same juvenile hall as those bullies!"
+  },
+  {
+   "speaker": "bruno",
+   "emotion": "excited",
+   "text": "Look at them through the glass, they're actually fighting while the cops [beat] are breaking down the front office door with a battering ram!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "I'm not scared of a cell if it means you finally stop [beat] stealing from the kids who actually work hard for their grades in this place!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "panic",
+   "text": "Wait, where is the drive? I put it right here on the desk [beat] and now it’s gone, Nix, give it back to me this instant or I'll kill you!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "smug",
+   "text": "I didn't take it, but I did notice that Milli was [beat] crawling around under your desk five minutes ago with her pockets full of candy."
+  },
+  {
+   "speaker": "huda",
+   "emotion": "shock",
+   "text": "The little sister? If she leaks those documents to the school board [beat] we are both going to spend the next ten years behind bars!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "The door is opening and the officers have their zip ties ready [beat] so I guess we’re about to find out whose story they believe first!"
+  }
+ ]
+}
