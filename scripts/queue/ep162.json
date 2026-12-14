@@ -1,0 +1,81 @@
+{
+ "title": "THE PRINCIPAL'S DARKEST SECRET 📁",
+ "topic": "The Evidence Leak",
+ "arc": "The Principal's Files",
+ "part": 43,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 44: THE MAYOR'S CALL",
+ "bg_hints": [
+  "school office",
+  "police lights",
+  "security monitors"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Wait! Don't put those zip ties on me yet because the principal's own phone [beat] just started broadcasting the real crime to everyone in the room!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "panic",
+   "text": "Officer, please ignore that screen and arrest this boy immediately [beat] before he ruins the reputation of this entire school with his lies!"
+  },
+  {
+   "speaker": "bruno",
+   "emotion": "smug",
+   "text": "I didn't think you actually had the guts to hit send, Nix [beat] but I guess we’re all going down together now that the secret is out!"
+  },
+  {
+   "speaker": "kamal",
+   "emotion": "shock",
+   "text": "Wait a second, these bank statements on the monitor don't match the school's budget [beat] and why is my signature on a document I've never seen before?"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "Because Huda didn't just frame me for the break-in [beat] she used our student ID numbers to open offshore accounts and hide the stadium money!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "angry",
+   "text": "That is a complete fabrication [beat] and if anyone dares to look at those files any closer, I will make sure you never graduate from this district!"
+  },
+  {
+   "speaker": "joy",
+   "emotion": "excited",
+   "text": "It’s too late to threaten us now [beat] because I just realized the live stream isn't just in this room, it’s playing on every smartboard in the building!"
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "The officers stopped moving toward Nix [beat] as they watched the principal's face turn from a mask of authority into a pale ghost of pure terror."
+  },
+  {
+   "speaker": "rafiq",
+   "emotion": "angry",
+   "text": "I came here because I thought my son was in trouble [beat] but it looks like I need to call a much more expensive lawyer for the woman running this school!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "whisper",
+   "text": "You think you've won [beat] but you have no idea who actually authorized those transfers or how deep this corruption goes beyond these four walls!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "smug",
+   "text": "Tell it to the judge, Huda [beat] because your private server just finished uploading the last five years of deleted emails to the police department!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "panic",
+   "text": "Wait, if that folder finished uploading [beat] then they’re going to see the 'Phase Two' file that wasn't supposed to be opened until next semester!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "What exactly is 'Phase Two' [beat] and why does the file icon have the logo of the mayor's office flashing right in the middle of it?"
+  }
+ ]
+}
