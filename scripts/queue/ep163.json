@@ -1,0 +1,85 @@
+{
+ "title": "THE MAYOR'S CALL 📞",
+ "topic": "School corruption and family betrayal",
+ "arc": "The Principal's Files",
+ "part": 44,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 45: THE BULLDOZERS ARRIVE",
+ "bg_hints": [
+  "school",
+  "city"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "CLOSE THE LAPTOP RIGHT NOW [beat] BEFORE THAT FLASHING MAYOR'S LOGO SENDS A SILENT ALARM STRAIGHT TO THE POLICE STATION!"
+  },
+  {
+   "speaker": "joy",
+   "emotion": "panic",
+   "text": "It’s too late because the webcam just turned on by itself [beat] and I can see a live feed of the city council chamber on the screen!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Wait [beat] that’s not just a video feed, it’s a list of every house in our neighborhood marked with a giant red 'X' for demolition!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "angry",
+   "text": "I told you to stay out of my private folders [beat] and now you’ve seen the blueprint for the new downtown stadium that doesn’t exist yet!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Principal Huda [beat] how can you be planning to destroy our homes just to build a sports arena for a team that hasn't even been hired?"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "It’s called urban development [beat] and the Mayor is willing to pay me a massive bonus for making sure the school board doesn't complain."
+  },
+  {
+   "speaker": "joy",
+   "emotion": "shock",
+   "text": "You’re taking bribes to kick your own students out of their houses [beat] while pretending to care about our education in the morning?"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "deadpan",
+   "text": "I care about results [beat] and Phase Two requires a clean slate of land where your annoying little playground currently sits."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "The phone is ringing again [beat] and the caller ID says 'MAYOR PRIVATE CELL', what are we supposed to do if he asks for an update?"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "angry",
+   "text": "Shut your mouths and stay in those chairs [beat] while I explain to the Mayor why two brainless brats are messing with a million-dollar deal!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Wait a minute [beat] I recognize that voice coming through the speaker, that isn't the Mayor, that sounds exactly like my Uncle Jamal!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "Your rich Uncle Jamal is the primary investor [beat] and he thinks your family’s house is a worthless eyesore that needs to be flattened."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "My own family is trying to bankrupt us [beat] just so they can build a luxury parking lot over our living room floor?"
+  },
+  {
+   "speaker": "joy",
+   "emotion": "panic",
+   "text": "Look out the window [beat] because the bulldozers just pulled up to the front gate and they aren't waiting for the morning bell to ring!"
+  }
+ ]
+}
