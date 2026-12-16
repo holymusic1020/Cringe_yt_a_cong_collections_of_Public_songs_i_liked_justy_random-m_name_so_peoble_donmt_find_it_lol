@@ -1,0 +1,80 @@
+{
+ "title": "BULLDOZERS AT THE GATE 🚜",
+ "topic": "school demolition conspiracy",
+ "arc": "The Principal's Files",
+ "part": 45,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "THE BASEMENT HORROR",
+ "bg_hints": [
+  "school demolition",
+  "city construction"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Everyone get down because those bulldozers are smashing through the main entrance right now [beat] and I don't think they're here for repairs!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "Step aside Nix [beat] unless you want to be part of the new foundation for the luxury condos I'm building on top of your lockers!"
+  },
+  {
+   "speaker": "joy",
+   "emotion": "panic",
+   "text": "Wait a second [beat] the principal just admitted to selling our school for profit while we were still sitting in second period math class!"
+  },
+  {
+   "speaker": "bruno",
+   "emotion": "angry",
+   "text": "I usually like breaking things [beat] but even I know that destroying the gym where I keep my secret snacks is going way too far!"
+  },
+  {
+   "speaker": "kamal",
+   "emotion": "shock",
+   "text": "This is madness Huda [beat] the school board hasn't authorized any demolition and your signature on those papers looks like a total forgery!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "Look at the foreman [beat] he's not even checking for students inside because he's being paid double to make sure this place is dust by midnight!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "You always were too smart for your own good [beat] but a math teacher and some bratty kids can't stop a ten-ton wrecking ball!"
+  },
+  {
+   "speaker": "ding",
+   "emotion": "shock",
+   "text": "I just checked the blueprints Nix [beat] and there is a massive hidden vault underneath the cafeteria that isn't on any of the public maps!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "That is why she wants it gone [beat] she's trying to bury the evidence of the stolen scholarship funds before the state auditors arrive tomorrow!"
+  },
+  {
+   "speaker": "bruno",
+   "emotion": "excited",
+   "text": "Move out of the way [beat] if I can tackle a varsity quarterback then I can definitely stop a guy driving a yellow tractor!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "It is too late because the engine is revving [beat] and the first wall is about to come down right on top of your precious memories!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Wait [beat] stop the engine right now because I have the Mayor on speakerphone and he has a few questions about his missing campaign money!"
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "Huda froze as the bulldozer's blade stopped inches from the brick [beat] but the real danger was just beginning to crawl out from the basement."
+  }
+ ]
+}
