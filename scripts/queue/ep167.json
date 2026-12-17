@@ -1,0 +1,85 @@
+{
+ "title": "My cousin sold me out to the Principal! 🚔",
+ "topic": "family betrayal and secret tech",
+ "arc": "The Crypto Basement",
+ "part": 2,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 3: THE FINAL LOCKDOWN",
+ "bg_hints": [
+  "dark basement electronics",
+  "police sirens city lights"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "GET AWAY FROM THE WINDOW [beat] UNLESS YOU WANT THE SWAT TEAM TO SEE YOUR UGLY FACE AND START SHOOTING!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "angry",
+   "text": "Shut up Nix [beat] they aren't here for me, they’re here because your stupid grade hack triggered a federal cyber-alert!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "You're a liar [beat] that 'gaming PC' of yours is literally glowing blood red and making loud siren sounds right now!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "It’s just a cooling sequence [beat] but if you don't help me hide this hardware, we’re both going to juvenile detention tonight!"
+  },
+  {
+   "speaker": "lubna",
+   "emotion": "shock",
+   "text": "Nix, why is there a black SUV parked on our sidewalk [beat] and why are men in suits talking to your Father in the driveway?"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "Tell them he's not home [beat] or tell them he's busy... I don't know, just don't let anyone inside this basement!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "angry",
+   "text": "You pathetic coward [beat] if they find the encrypted server under these floorboards, Jamal is going to disown both of us!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Wait [beat] Uncle Jamal is the one who gave you the seed phrase for the vault? This is way bigger than a PC!"
+  },
+  {
+   "speaker": "jamal",
+   "emotion": "smug",
+   "text": "Move aside boys [beat] if the feds are actually outside, I need to wipe the primary drive before the neighbors start filming!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Uncle Jamal [beat] how did you get past the police line, and why are you carrying a literal electromagnetic pulse device?"
+  },
+  {
+   "speaker": "jamal",
+   "emotion": "smug",
+   "text": "I didn't get past them [beat] I invited them here because I’m the one who reported your little school grade hack, Nix!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "You betrayed your own family [beat] just to distract everyone from your illegal crypto mining operation in our basement?"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "shock",
+   "text": "It's too late Nix [beat] look at the door... those aren't the feds, that's the Principal and the school board!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "angry",
+   "text": "We tracked the IP address [beat] and we’re here to take more than just your computer, we're taking your entire future!"
+  }
+ ]
+}
