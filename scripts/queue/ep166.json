@@ -1,0 +1,80 @@
+{
+ "title": "My cousin's \"gaming PC\" is actually a secret bank vault! 🏦",
+ "topic": "suspicion",
+ "arc": "The Crypto Basement",
+ "part": 1,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 2: THE FEDS ARRIVE",
+ "bg_hints": [
+  "working",
+  "city"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "RIKU! Why is our electricity bill three thousand dollars [beat] and why is your bedroom floor literally vibrating like a jet engine!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "Shut the door and keep your voice down [beat] because you have no idea how much digital gold is currently flowing through these pipes!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "I don't care about gold, Mom is downstairs [beat] having a total meltdown because the neighborhood lights are flickering like a horror movie!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "smug",
+   "text": "This isn't just a gaming rig, it's a high-frequency node [beat] I built using Uncle Jamal's old server racks that he reported stolen last month!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "You're telling me you're using stolen equipment [beat] to run a massive operation right under our parents' noses without a single permit?"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "whisper",
+   "text": "Jamal didn't lose them, he gave them to me to 'hide' for the insurance [beat] but I realized I could use them to bypass the local power grid!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "You are literally sucking power from the entire street [beat] and now everyone’s internet is down while your room smells like burnt plastic!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "excited",
+   "text": "Just look at this digital wallet balance climbing every single second [beat] and if the cooling holds for one more hour, we are officially retired!"
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "The illegal server farm was generating enough heat to melt a glacier [beat] and the hum was becoming audible from the sidewalk outside."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Riku, look out the window! Why is there a dark van parked at the hydrant [beat] and why are they holding thermal cameras?"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "Keep your head down! If they scan the walls [beat] they'll see the massive heat signature coming from this overclocked setup!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "I’m not going to jail for your crypto-scam [beat] so I’m going downstairs to pull the main breaker before the police kick the door in!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "smug",
+   "text": "If you touch that breaker, Nix [beat] I’ll tell Mom that you were the one who hacked the school's grade system last semester!"
+  }
+ ]
+}
