@@ -1,0 +1,80 @@
+{
+ "title": "The Cops Just Burst In! 🚔",
+ "topic": "The police raid the school basement crypto farm.",
+ "arc": "The Crypto Basement",
+ "part": 5,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 6: THE REAL HACKER",
+ "bg_hints": [
+  "school",
+  "working"
+ ],
+ "lines": [
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "The sirens are literally screaming outside [beat] and you're just standing there like a statue while my life flashes before my eyes!"
+  },
+  {
+   "speaker": "tuli",
+   "emotion": "smug",
+   "text": "I told you that your little basement business was going to backfire [beat] but you were too busy counting fake digital coins to listen to me."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "Shut your mouth Tuli [beat] if the cops find these encrypted drives, we aren’t just getting suspended, we’re going to a juvenile detention center!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "angry",
+   "text": "Open this door immediately [beat] I have the campus security and the local authorities right behind me, and there is nowhere left for you to run."
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "Nix, I can't wipe the mainframe in time [beat] the cooling fans are spinning so loud it’s basically a giant neon sign pointing at our crime!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "Throw the main breaker and grab the black bag [beat] we have to jump through the ventilation shaft before Huda gets the master key to work."
+  },
+  {
+   "speaker": "tuli",
+   "emotion": "smug",
+   "text": "Good luck with that [beat] I already told Principal Huda about the vents, so you’re basically just delivering yourselves directly into the handcuffs."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "You’re a total traitor Tuli [beat] I hope that clean record was worth destroying your own brother’s entire future and reputation!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "angry",
+   "text": "Step away from the hardware boys [beat] I see the smoke coming from those illegal servers and the police are already coming down the stairs."
+  },
+  {
+   "speaker": "riku",
+   "emotion": "shock",
+   "text": "Wait a second [beat] the monitor just changed, this isn't just a mining script anymore, someone else is remotely accessing our entire school network!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "What are you talking about Riku [beat] if we didn't start that upload, then who is currently draining the school's emergency scholarship fund right now?"
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "The police burst through the door [beat] but the screen shows a progress bar that’s already at ninety-nine percent and counting."
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "It wasn't us [beat] but with the police standing right there, we are the only ones holding the bag for a million-dollar heist!"
+  }
+ ]
+}
