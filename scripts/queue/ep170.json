@@ -1,0 +1,85 @@
+{
+ "title": "My sister sold me out for a clean record! 💻",
+ "topic": "The Crypto Basement Betrayal",
+ "arc": "The Crypto Basement",
+ "part": 4,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 5: THE POLICE ARRIVE",
+ "bg_hints": [
+  "working",
+  "school"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "WHO ARE YOU TALKING ABOUT [beat] BECAUSE I SWEAR ON MY PC THAT NONE OF MY FRIENDS WOULD EVER SNITCH ON THIS CRYPTO SETUP!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "Oh, you think loyalty is cheap in this school [beat] but everyone has a price when their grades are literally circling the drain, Nix."
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "Principal Huda, please, [beat] the rigs aren't even pulling that much power from the school's grid, it was just a small side hustle!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "angry",
+   "text": "A small side hustle that caused a total blackout in the science wing [beat] and now the board is demanding someone’s head on a silver platter."
+  },
+  {
+   "speaker": "joy",
+   "emotion": "angry",
+   "text": "I told you we should have used the library basement instead, [beat] there's no way Riku’s cooling fans were going to stay quiet forever!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Wait, [beat] Huda said it was someone in this room, and Joy, you’re the only one who didn't look surprised when she walked in today."
+  },
+  {
+   "speaker": "joy",
+   "emotion": "panic",
+   "text": "Don't you dare look at me like that [beat] I’ve been coding those mining bots for months just to pay for my new monitor, why would I kill the golden goose?"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "The person who ratted you out isn't interested in your crypto, [beat] they wanted something much more valuable, like an official pardon for their own crimes."
+  },
+  {
+   "speaker": "riku",
+   "emotion": "shock",
+   "text": "You mean there’s another secret in this basement [beat] that we don't even know about yet, something bigger than twenty thousand dollars in Bitcoin?"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "deadpan",
+   "text": "Step forward from the shadows, [beat] and show your face so Nix can see exactly what family loyalty looks like when the pressure is finally applied."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "sad",
+   "text": "Tuli? [beat] No, it can’t be you, why would you ever step foot in this basement after everything we have been through together this year?"
+  },
+  {
+   "speaker": "tuli",
+   "emotion": "smug",
+   "text": "I'm sorry Nix, [beat] but Huda promised she'd wipe my permanent record if I gave her the location of your illegal mining server tonight."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "You sold out your own brother for a clean record [beat] while I was literally planning to pay off your college tuition with these profits?"
+  },
+  {
+   "speaker": "tuli",
+   "emotion": "smug",
+   "text": "There’s one more thing you didn't realize, [beat] Huda isn't the only one I told, and the police are already pulling into the school parking lot!"
+  }
+ ]
+}
