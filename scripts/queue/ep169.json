@@ -1,0 +1,80 @@
+{
+ "title": "Huda caught us in the Crypto Basement! 🚔",
+ "topic": "school mystery and betrayal",
+ "arc": "The Crypto Basement",
+ "part": 3,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 4: THE BIG REVEAL",
+ "bg_hints": [
+  "working",
+  "school"
+ ],
+ "lines": [
+  {
+   "speaker": "huda",
+   "emotion": "angry",
+   "text": "YOU TWO BETTER UNPLUG THAT SERVER [beat] OR I WILL ENSURE YOUR NAMES ARE SCRUBBED FROM EVERY COLLEGE LIST IN THE COUNTRY!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "Principal Huda, please just listen, [beat] it’s just a small-scale math experiment that accidentally used a bit too much school electricity!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "A math experiment doesn't cause a total neighborhood blackout [beat] or generate five thousand dollars in unpaid utility bills in seventy-two hours!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Wait, someone must have sold us out, [beat] because there is no physical way you found this hidden basement trapdoor by yourself!"
+  },
+  {
+   "speaker": "jamal",
+   "emotion": "smug",
+   "text": "I didn’t just find it, [beat] I actually helped fund the high-powered cooling system for this entire secret operation through my company!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "Uncle Jamal? [beat] Why are you standing there next to the Principal with a folder full of our private server logs?"
+  },
+  {
+   "speaker": "jamal",
+   "emotion": "smug",
+   "text": "Business is all about leverage, boys, [beat] and the school board offered me a massive tax break to expose this little illegal farm!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "angry",
+   "text": "So you betrayed your own family [beat] just to save a few pennies on your corporate taxes after you promised to make us millionaires?"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "deadpan",
+   "text": "It is not just about the taxes, [beat] the school district now legally owns every single bit of currency stored on those hard drives!"
+  },
+  {
+   "speaker": "rafiq",
+   "emotion": "shock",
+   "text": "Principal Huda, I got your message, [beat] I came as fast as I could when I heard my son was involved in a criminal conspiracy!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "sad",
+   "text": "Dad, please, we were only doing this [beat] to help pay the bills so you wouldn't have to work three different jobs anymore!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "angry",
+   "text": "Save the sob story for the detectives, [beat] because the person who actually called the police is walking through that door right now!"
+  },
+  {
+   "speaker": "jamal",
+   "emotion": "smug",
+   "text": "Wait until you see who really ratted you out, [beat] it’s the one person in this room you never expected to turn their back on you!"
+  }
+ ]
+}
