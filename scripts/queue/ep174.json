@@ -1,0 +1,80 @@
+{
+ "title": "Grandma's Crypto Heist! 👵",
+ "topic": "hacking and family betrayal",
+ "arc": "The Crypto Basement",
+ "part": 7,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 8: THE PRINCIPAL'S SECRET",
+ "bg_hints": [
+  "working",
+  "city"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "THE BASEMENT DOOR IS JAMMED FROM THE OUTSIDE [beat] AND THE SERVERS ARE STARTING TO SMOKE!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "shock",
+   "text": "I can’t believe Nani actually pulled it off [beat] she drained every single wallet and left us here to take the fall for the hack!"
+  },
+  {
+   "speaker": "joy",
+   "emotion": "panic",
+   "text": "The ventilation system just shut down [beat] and if we don't get out of here in two minutes, we are going to be baked alive like her famous muffins!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "Quit talking about snacks and help me find the emergency override switch [beat] before the lithium batteries decide to turn this house into a crater!"
+  },
+  {
+   "speaker": "ding",
+   "emotion": "excited",
+   "text": "I found a hidden panel behind the rack [beat] but it requires a physical key that looks exactly like the one Nani wears around her neck!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "She didn't just take the key [beat] she blocked our cell signals so we can't even call Uncle Jamal to tell him his private jet was stolen!"
+  },
+  {
+   "speaker": "lubna",
+   "emotion": "shock",
+   "text": "Nix, why is there thick black smoke coming out of the laundry chute [beat] and why is the Wi-Fi password suddenly changed to 'Goodbye Suckers'?"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "whisper",
+   "text": "Mom, you need to get Milli and Tuli out of the house right now [beat] because this basement is literally seconds away from a total thermal meltdown!"
+  },
+  {
+   "speaker": "joy",
+   "emotion": "excited",
+   "text": "Wait, I managed to hotwire the door control [beat] but it’s triggered a secondary countdown that I’ve never seen on any computer before!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "That isn't a countdown for the servers [beat] it's a live feed of the Principal’s office, and Nani is currently sitting in his chair!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "She’s not just running away [beat] she’s routing the entire stolen transaction through our student IDs to make us look like the masterminds!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "If we don't stop her in the next thirty seconds [beat] the police will be at our front door before we even get out of this basement!"
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "As the door finally creaks open [beat] the boys realize that Nani’s grand escape was never about the money, it was about pure revenge."
+  }
+ ]
+}
