@@ -1,0 +1,80 @@
+{
+ "title": "The REAL Hacker Revealed! 💻",
+ "topic": "hacking, family drama, betrayal",
+ "arc": "The Crypto Basement",
+ "part": 6,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 7: THE GREAT ESCAPE",
+ "bg_hints": [
+  "working",
+  "city"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "STOP [beat] IF YOU CUFF US NOW YOU WILL NEVER CATCH THE PERSON WHO ACTUALLY EMPTIED THAT WALLET!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "shock",
+   "text": "Nix [beat] they found the hard drive under my bed, we are dead meat and no one is going to believe we were framed!"
+  },
+  {
+   "speaker": "lubna",
+   "emotion": "sad",
+   "text": "My own son [beat] running a digital heist from the basement while I thought you were just playing Minecraft all night!"
+  },
+  {
+   "speaker": "phupu",
+   "emotion": "smug",
+   "text": "I told you, Lubna [beat] that boy has always had shifty eyes and a talent for taking things that do not belong to him!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "Shut up, Phupu [beat] I see the hidden terminal running on your phone right now and it is connected to our local network!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "shock",
+   "text": "Wait a second [beat] the IP address pinging the main server isn't coming from this basement at all, it's coming from upstairs!"
+  },
+  {
+   "speaker": "phupu",
+   "emotion": "panic",
+   "text": "That is ridiculous [beat] I can barely open my email, how could I possibly be some kind of international crypto mastermind?"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "You aren't [beat] but you have been letting someone else use your guest login every single night for the last three months!"
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "The police move toward the stairs as a faint clicking sound [beat] echoes from the dark guest bedroom at the end of the hall."
+  },
+  {
+   "speaker": "lubna",
+   "emotion": "shock",
+   "text": "But the only person staying in that room [beat] is your sweet little sister who doesn't even know what a blockchain is!"
+  },
+  {
+   "speaker": "milli",
+   "emotion": "smug",
+   "text": "I told you guys I needed a better GPU [beat] but you wouldn't listen, so I had to find a way to fund my own upgrades."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Milli [beat] you are seven years old, there is no way you just laundered a million dollars through a cold wallet!"
+  },
+  {
+   "speaker": "milli",
+   "emotion": "smug",
+   "text": "Age is just a number [beat] and now that the transaction is finalized, I think it is time for me to disappear forever!"
+  }
+ ]
+}
