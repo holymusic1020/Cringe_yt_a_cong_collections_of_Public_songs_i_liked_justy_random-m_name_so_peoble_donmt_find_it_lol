@@ -1,0 +1,85 @@
+{
+ "title": "THE PRINCIPAL'S CRYPTO TRAP IS EXPLODING! 💣",
+ "topic": "school",
+ "arc": "The Crypto Basement",
+ "part": 10,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 11: THE FINAL SHOWDOWN",
+ "bg_hints": [
+  "school",
+  "working"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "THE WHOLE SERVER IS GLOWING RED AND I DON’T THINK SMASHING IT WAS THE RIGHT MOVE AT ALL! [beat] THE ENTIRE ROOM IS STARTING TO SMOKE!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "shock",
+   "text": "Nix you idiot [beat] that wasn't the hard drive, that was the pressurized liquid cooling system and now we’re literally breathing in toxic crypto fumes!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "I see you’ve found my little mining operation [beat] but unfortunately for your permanent records, I installed a remote lockdown for uninvited guests."
+  },
+  {
+   "speaker": "ding",
+   "emotion": "panic",
+   "text": "The door just hissed shut and I can’t pull the handle [beat] Principal Huda is literally trapping us in a basement filled with poisonous gas and heat!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "Open this door right now you crazy lady [beat] we have the digital logs showing you used the school budget to buy forty thousand graphics cards!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "deadpan",
+   "text": "Those logs are currently melting in that pile of plastic you just smashed [beat] and by tomorrow morning, you boys will be the scapegoats for the fire."
+  },
+  {
+   "speaker": "joy",
+   "emotion": "shock",
+   "text": "Wait, look behind the main server rack [beat] there’s a second backup drive that’s still spinning, if we grab that, we can prove she’s the one who did it!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "I can’t reach it because the floor is covered in boiling coolant [beat] Nix, use your jacket to bridge the gap or we lose the evidence in thirty seconds!"
+  },
+  {
+   "speaker": "kamal",
+   "emotion": "neutral",
+   "text": "Step away from the hardware children [beat] I’m afraid I can’t let you ruin a business venture that pays my salary much better than math ever did."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Mr. Kamal? [beat] You were in on this the whole time? You’re the one who’s been failing us to keep us distracted from what's under the floorboards!"
+  },
+  {
+   "speaker": "kamal",
+   "emotion": "smug",
+   "text": "It was a perfect system until you kids started snooping [beat] now hand over your phones or I’ll make sure you never graduate from any school in this state."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "You think we’re scared of a failing grade? [beat] Riku, hit the emergency fire suppression button and let’s see how your precious servers handle a flood!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "panic",
+   "text": "Don’t you dare touch that lever [beat] if the water hits those live wires, this entire wing of the school is going to explode into the atmosphere!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "smug",
+   "text": "Then I guess we’re all going down together [beat] unless you want to start talking about how to fix our grades right now, three, two, one..."
+  }
+ ]
+}
