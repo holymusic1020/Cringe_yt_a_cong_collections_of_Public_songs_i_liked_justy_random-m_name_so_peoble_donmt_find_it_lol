@@ -1,0 +1,85 @@
+{
+ "title": "THE MYSTERY OF THE MELTING WALLS 🌡️",
+ "topic": "family tech secret",
+ "arc": "The Hidden Server",
+ "part": 1,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 2: THE BASEMENT BREAK-IN",
+ "bg_hints": [
+  "working",
+  "city"
+ ],
+ "lines": [
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "DON'T OPEN THAT VENT NIX! If the cold air gets out [beat] we are both going to be grounded until we are thirty years old!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Why is the hallway wall literally sweating, Riku? [beat] The paint is bubbling and I can hear a jet engine screaming behind the drywall!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "whisper",
+   "text": "It is just a small [beat] highly efficient cooling system for my school project, so just keep your voice down before Dad hears us!"
+  },
+  {
+   "speaker": "rafiq",
+   "emotion": "angry",
+   "text": "Why is our electricity bill three thousand dollars this month?! [beat] I am going to tear this house apart until I find what is sucking the power!"
+  },
+  {
+   "speaker": "lubna",
+   "emotion": "shock",
+   "text": "Rafiq, look at the smart meter in the garage! [beat] It is spinning so fast that I think it is actually about to catch fire and explode!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "whisper",
+   "text": "Riku, you didn't just build a school project. [beat] You are running a massive crypto mining farm inside the wall insulation, aren't you?"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "smug",
+   "text": "It is not just mining, Nix. [beat] I am hosting a private server for the world's biggest underground tournament and the cash pot is huge!"
+  },
+  {
+   "speaker": "rafiq",
+   "emotion": "angry",
+   "text": "I can smell burning plastic coming from the pantry! [beat] If this is another one of your tech innovations, Riku, you are dead meat!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "Dad is headed for the laundry room with a heavy sledgehammer! [beat] You have exactly ten seconds to hide the evidence or we are finished!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "I cannot just turn it off! [beat] If the server drops now, I lose the security deposit and three months of my hard-earned progress!"
+  },
+  {
+   "speaker": "lubna",
+   "emotion": "shock",
+   "text": "The floorboards in the kitchen are actually warm to the touch! [beat] Is there a volcano forming under our foundation or what is happening?"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Wait, why is the high-speed Wi-Fi signal coming from the ceiling fan? [beat] Riku, how deep does this secret wiring actually go?"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "whisper",
+   "text": "Just help me move the heavy fridge in front of the access panel [beat] before Dad breaks through the guest room wall with that hammer!"
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "Nix realized that his cousin wasn't just a gamer [beat] he was a digital architect building a disaster that was waiting to happen."
+  }
+ ]
+}
