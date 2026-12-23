@@ -1,0 +1,85 @@
+{
+ "title": "THE BASEMENT BREAK-IN 🏚️",
+ "topic": "The Hidden Server Escalation",
+ "arc": "The Hidden Server",
+ "part": 2,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 3: THE MELTDOWN",
+ "bg_hints": [
+  "working",
+  "satisfying"
+ ],
+ "lines": [
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "GET YOUR HANDS OFF THAT LEVER [beat] OR THE ENTIRE NEIGHBORHOOD IS GOING TO GO COMPLETELY DARK!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "I don't care about the power [beat] the walls upstairs are literally sweating oil and I can hear the floorboards groaning!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "smug",
+   "text": "Move aside Riku [beat] I am not letting you turn our house into a high-voltage furnace just for your stupid leaderboard points."
+  },
+  {
+   "speaker": "riku",
+   "emotion": "angry",
+   "text": "It’s not just a game [beat] you idiot [beat] I’m running a decentralized node that’s currently keeping the local power grid stable."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Your basement looks like a mad scientist's lab [beat] and the smell of ozone is making me feel like I am standing inside a giant toaster."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "Wait [beat] why are there six liquid nitrogen tanks connected to Dad's old workbench and why is the floor glowing purple?"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "whisper",
+   "text": "Don't touch the purple cables [beat] that is the fiber-optic feed that is siphoning data from the city hospital next door."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "You are stealing hospital data [beat] Riku you have officially lost your mind and I am calling Rafiq right this second!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "smug",
+   "text": "Go ahead and call him [beat] but as soon as you unlock your phone [beat] my system will detect the signal and trigger a hard wipe."
+  },
+  {
+   "speaker": "riku",
+   "emotion": "deadpan",
+   "text": "Everything goes [beat] your photos [beat] your texts to Mira [beat] even your cloud backups will be incinerated in seconds."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "You think you can blackmail me while the foundation of our house is vibrating apart [beat] just look at the ceiling!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "The cracks are spreading [beat] and there is a weird blue liquid starting to drip onto your servers [beat] Riku look out!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "shock",
+   "text": "That is not liquid [beat] that is the containment seal breaking [beat] we need to get out before the pressure builds up!"
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "The door suddenly slammed shut [beat] locking them inside as the basement began to fill with a blinding [beat] blue light."
+  }
+ ]
+}
