@@ -1,0 +1,85 @@
+{
+ "title": "THE PRINCIPAL'S SECRET SERVER 💻",
+ "topic": "School mystery and digital betrayal",
+ "arc": "The Hidden Server",
+ "part": 4,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 5: THE FINAL SHUTDOWN",
+ "bg_hints": [
+  "city",
+  "satisfying"
+ ],
+ "lines": [
+  {
+   "speaker": "joy",
+   "emotion": "panic",
+   "text": "GRAB THE RAILING NIX [beat] OR YOU'RE GOING TO FALL DIRECTLY INTO THE DATA CORE LAVA!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "I've got you [beat] but we need to find the override switch before this whole server farm self-destructs!"
+  },
+  {
+   "speaker": "joy",
+   "emotion": "shock",
+   "text": "The floor tiles are retracting so fast [beat] and there's a shadowy figure standing behind the glass partition!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Wait, I recognize that silhouette [beat] that's not a hacker, that's someone from the school faculty!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "You kids really shouldn't have come looking for the school's secret crypto-mining basement [beat] it's very private."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "Principal Huda, you're using the school's electricity [beat] to fund your own private island while the gym roof leaks?"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "deadpan",
+   "text": "The school board wouldn't give me a raise [beat] so I decided to take matters into my own digital hands."
+  },
+  {
+   "speaker": "joy",
+   "emotion": "shock",
+   "text": "She's not just mining crypto [beat] look at the monitors, she's selling our private student records to the dark web!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "excited",
+   "text": "Data is the new gold, and you two [beat] are about to become a very unfortunate hardware malfunction."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "The platform is tilting [beat] Joy, try to jump to the maintenance ladder on the left side of the wall!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "That ladder is electrified [beat] I wouldn't touch it unless you want to become a human circuit breaker!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "whisper",
+   "text": "I see a manual override cable [beat] but I’ll have to jump across the pit to reach the main terminal!"
+  },
+  {
+   "speaker": "joy",
+   "emotion": "panic",
+   "text": "Nix don't do it [beat] the floor is completely gone and the emergency lasers are just turning on now!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Someone else is remotely logging into the system [beat] wait, is that my Mom's admin password on the screen?"
+  }
+ ]
+}
