@@ -1,0 +1,85 @@
+{
+ "title": "THE SYSTEM MELTDOWN 💥",
+ "topic": "The Hidden Server Part 3",
+ "arc": "The Hidden Server",
+ "part": 3,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "PART 4: THE UNMASKING",
+ "bg_hints": [
+  "working",
+  "city"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "Riku, get back from the mainframe [beat] before the whole room literally explodes into a million tiny pieces!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "I can't even see the control panel [beat] because this blue light is burning my retinas like a high-powered laser!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Wait, look at those monitors [beat] every single security camera in the neighborhood is streaming directly to this basement!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "whisper",
+   "text": "Nix, this isn't just a gaming server [beat] someone is using our house to spy on every single person on the block!"
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "The heat from the server racks began to melt the plastic casing [beat] making the air smell like burnt rubber and dark secrets."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "The door won't budge an inch [beat] and my phone signal just completely flatlined the second that blue light turned on!"
+  },
+  {
+   "speaker": "lubna",
+   "emotion": "angry",
+   "text": "Nix! Riku! If you two are playing games down there while the oven is on [beat] you are both grounded for a year!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "shock",
+   "text": "Nix, look at the screen labeled 'RAFIQ' [beat] why is there a live GPS tracker following your dad’s car right now?"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "whisper",
+   "text": "That is not just a tracker [beat] it looks like a remote kill-switch for the car’s entire electrical engine system!"
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "Suddenly, a loud alarm siren started blaring [beat] as a massive red countdown appeared on every monitor in the room."
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "We have exactly sixty seconds [beat] before this entire server wipes itself and probably takes the whole house with it!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "I don't care about the house [beat] we need to stop that signal before Dad’s car crashes on the main highway!"
+  },
+  {
+   "speaker": "lubna",
+   "emotion": "shock",
+   "text": "Boys? Why is there smoke coming from under the basement door [beat] and why did the power in the kitchen just go out?"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "shock",
+   "text": "Nix, the countdown just hit zero [beat] and the entire floor is starting to open up underneath our feet!"
+  }
+ ]
+}
