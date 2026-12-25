@@ -1,0 +1,80 @@
+{
+ "title": "NANI IS THE SHADOW BOSS? 👵",
+ "topic": "The resolution of the hidden server mystery",
+ "arc": "The Hidden Server",
+ "part": 6,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "FINALE: NANI'S BINGO EMPIRE",
+ "bg_hints": [
+  "school",
+  "working"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "DON'T TOUCH THAT BUTTON PRINCIPAL HUDA [beat] OR YOU'LL BLOW THE ENTIRE SCHOOL INTO THE NEXT CENTURY!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "It is far too late for your heroics Nix [beat] the countdown is already hitting zero and the Shadow Boss is finally logging in!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "I’ve tried hacking the firewall but this insane encryption is [beat] way beyond anything a normal school official could ever code!"
+  },
+  {
+   "speaker": "nani",
+   "emotion": "angry",
+   "text": "Will you children stop that infernal screaming [beat] I am trying to focus on the final round of the World Bingo Championship!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Wait [beat] Nani? You are the Shadow Boss? You hijacked the entire district server just to play online Bingo without any lag?"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "shock",
+   "text": "She didn't just hijack it Nix [beat] your grandmother is actually the highest ranking player in the global underworld of digital gambling!"
+  },
+  {
+   "speaker": "nani",
+   "emotion": "smug",
+   "text": "The home internet kept cutting out during the big jackpot rounds [beat] so I made a little deal with Huda for a private fiber-optic line."
+  },
+  {
+   "speaker": "huda",
+   "emotion": "neutral",
+   "text": "She promised to pay off the entire school’s budget debt [beat] if I let her use the basement server room as her secret command center!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "deadpan",
+   "text": "Wait [beat] so that 'System Self-Destruct' countdown was actually just the timer for the start of the big Sunday night Bingo tournament?"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "You terrified the whole school and almost got us arrested [beat] just because you wanted a faster ping for your digital bingo cards?"
+  },
+  {
+   "speaker": "nani",
+   "emotion": "excited",
+   "text": "Hush now Nix [beat] I just won fifty thousand dollars and I am using a tiny chunk of it to buy you that new gaming PC you wanted!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "smug",
+   "text": "Suddenly this massive security breach feels a lot less [beat] like a serious crime and a lot more like a great family bonding experience!"
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "And that is how Nani became the most [beat] dangerous and richest player in the history of the school’s secret hidden server."
+  }
+ ]
+}
