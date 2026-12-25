@@ -1,0 +1,85 @@
+{
+ "title": "PRINCIPAL HUDA'S MASTER PLAN 😱",
+ "topic": "School mystery and digital sabotage",
+ "arc": "The Hidden Server",
+ "part": 5,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "FINALE: THE SHADOW BOSS",
+ "bg_hints": [
+  "school computer lab",
+  "flickering server lights"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "MY MOM IS NOT A HACKER [beat] SHE LITERALLY ASKS ME TO RESET HER NETFLIX PASSWORD EVERY SINGLE WEEKEND!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "shock",
+   "text": "Then explain why her encrypted admin credentials just bypassed the school firewall [beat] and started downloading the final exam answer keys!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "Move over, Riku! [beat] If someone is framing my mother to take the fall for the Principal’s illegal server, I am going to fry their entire hardware!"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "smug",
+   "text": "You boys really should learn when to stop snooping [beat] because curiosity doesn't just kill the cat, it gets their parents fired from the district."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Principal Huda? [beat] Why is your laptop showing a remote desktop connection to my mom’s office at the central administrative building right now?"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "deadpan",
+   "text": "Your mother is the head of IT security for the whole city [beat] which makes her the perfect scapegoat for any little digital accidents I might cause."
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "Nix, she’s not just downloading exams [beat] she’s wiping the entire student scholarship database and routing the funds to an offshore crypto-wallet!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "You think you're so smart [beat] but you forgot that my mom has a physical hardware key that overrides any remote login attempts from outside her office!"
+  },
+  {
+   "speaker": "lubna",
+   "emotion": "shock",
+   "text": "Nix, why is the principal holding me at the school gates [beat] and why did I just get an alert that my master password was used on this server?"
+  },
+  {
+   "speaker": "huda",
+   "emotion": "panic",
+   "text": "Lubna? You weren't supposed to be here for another twenty minutes [beat] security, take her phone and lock the doors to the computer lab immediately!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "excited",
+   "text": "Too late, Huda! [beat] Riku just mirrored the screen recording to the school’s main hallway monitors and the police department’s cyber-crime tip line!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "smug",
+   "text": "Actually Nix, I did one better [beat] I just triggered the fire alarm to ensure everyone in this building sees what’s on those monitors right now."
+  },
+  {
+   "speaker": "huda",
+   "emotion": "angry",
+   "text": "You arrogant little brats have no idea [beat] this server isn't just mine, it belongs to someone much higher up than a simple school principal!"
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "The principal reaches for a hidden switch under the desk [beat] as the screen turns bright red and displays a countdown labeled: SYSTEM SELF-DESTRUCT."
+  }
+ ]
+}
