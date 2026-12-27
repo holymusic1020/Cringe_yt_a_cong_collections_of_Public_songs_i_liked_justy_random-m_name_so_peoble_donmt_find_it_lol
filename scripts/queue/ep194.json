@@ -1,0 +1,80 @@
+{
+ "title": "GRANDPA IS THE FINAL BOSS! 👴",
+ "topic": "The secret identity of the world's top gamer is revealed.",
+ "arc": "The Hidden Server",
+ "part": 10,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "FINALE: THE GAMER GRANDPA",
+ "bg_hints": [
+  "working",
+  "city"
+ ],
+ "lines": [
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "Nani, you can’t just stop there, who is the mysterious Level 99 player [beat] that’s been wiping our entire server every single night!?"
+  },
+  {
+   "speaker": "nani",
+   "emotion": "smug",
+   "text": "Oh dear, I only run the business side of the empire, [beat] but I hired the most ruthless player in the world to handle the competition."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "Wait a minute, if you’re the CEO, then who is the one [beat] using my login to steal all my legendary loot at three in the morning?"
+  },
+  {
+   "speaker": "lubna",
+   "emotion": "panic",
+   "text": "I thought your father was just fixing the Wi-Fi in the basement, [beat] but the electricity bill says we’re running a small data center!"
+  },
+  {
+   "speaker": "rafiq",
+   "emotion": "shock",
+   "text": "Don’t look at me, I was just trying to find where [beat] all the snacks went, but the door to the basement is biometric now!"
+  },
+  {
+   "speaker": "dada",
+   "emotion": "deadpan",
+   "text": "You kids talk too much and play too little, [beat] especially when your reaction speeds are slower than a dial-up modem from the nineties."
+  },
+  {
+   "speaker": "tuli",
+   "emotion": "shock",
+   "text": "Dada? You’re wearing a haptic feedback vest under your sweater, [beat] and why do you have three liquid-cooled monitors hidden in the pantry?"
+  },
+  {
+   "speaker": "dada",
+   "emotion": "smug",
+   "text": "It’s called tactical concealment, Tuli, [beat] and I needed a quiet place to maintain my status as the global leader of the Shadow Guild."
+  },
+  {
+   "speaker": "nani",
+   "emotion": "excited",
+   "text": "He’s the reason your ping is always high, Nix, [beat] he’s been routing the neighborhood's entire bandwidth just to lower his own latency!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "angry",
+   "text": "So my own grandfather has been griefing me for months [beat] just so he could stay at the top of the world leaderboards!?"
+  },
+  {
+   "speaker": "dada",
+   "emotion": "deadpan",
+   "text": "It’s not griefing if I am teaching you a lesson in digital survival, [beat] now get out of my way, the world tournament starts in five minutes."
+  },
+  {
+   "speaker": "riku",
+   "emotion": "shock",
+   "text": "I can't believe it, our retirement-age grandparents [beat] are literally the most toxic and powerful power-couple in the entire gaming industry."
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "And that is how Nix learned that the lag wasn't a glitch, [beat] it was just Grandpa Dada dominating the digital world from the pantry."
+  }
+ ]
+}
