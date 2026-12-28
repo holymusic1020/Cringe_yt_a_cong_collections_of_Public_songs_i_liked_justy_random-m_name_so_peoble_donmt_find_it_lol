@@ -1,0 +1,75 @@
+{
+ "title": "GRANDPA IS THE ULTIMATE PRO! 🎮",
+ "topic": "The reveal of the secret pro gamer",
+ "arc": "The Hidden Server",
+ "part": 11,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "FINALE: DADA IS THE GOAT",
+ "bg_hints": [
+  "working",
+  "satisfying"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "panic",
+   "text": "SHUT DOWN THE SERVER RIGHT NOW OR THE ENTIRE NEIGHBORHOOD LOSES THEIR WIFI [beat] FOREVER!"
+  },
+  {
+   "speaker": "dada",
+   "emotion": "smug",
+   "text": "Put that mouse down Nix, [beat] you’re walking into a digital minefield that took me forty years to perfectly calibrate!"
+  },
+  {
+   "speaker": "riku",
+   "emotion": "shock",
+   "text": "I can't believe it... the legendary Ghost-King who crushed my career in one round is actually [beat] my own grandfather?"
+  },
+  {
+   "speaker": "dada",
+   "emotion": "deadpan",
+   "text": "Being retired is boring, [beat] so I wired the pantry with a fiber-optic backbone that bypasses the local provider's bottleneck."
+  },
+  {
+   "speaker": "rafiq",
+   "emotion": "angry",
+   "text": "I wondered why our electricity bill looked like we were running a secret [beat] bitcoin farm in the cereal aisle!"
+  },
+  {
+   "speaker": "dada",
+   "emotion": "smug",
+   "text": "It’s not about the money Rafiq, [beat] it’s about the pure, unadulterated thrill of outplaying teenagers from across the globe before dinner!"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "sad",
+   "text": "But Grandpa, [beat] I’ve been practicing for the national qualifiers for six months just to get beaten by a man who uses a trackball!"
+  },
+  {
+   "speaker": "dada",
+   "emotion": "excited",
+   "text": "Precision is in the wrist Nix, [beat] not in the RGB lighting or that overpriced mechanical keyboard your mother bought you."
+  },
+  {
+   "speaker": "lubna",
+   "emotion": "angry",
+   "text": "If you can hack the mainframe, [beat] you can certainly figure out how to repair the dishwasher you short-circuited with your overclocking!"
+  },
+  {
+   "speaker": "dada",
+   "emotion": "smug",
+   "text": "Fine, [beat] I’ll share the secret server access, but only if Nix finally learns how to properly parry in the final boss stage."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "excited",
+   "text": "I guess if you can’t beat the boss, [beat] you might as well join his party and let him carry you to the championship!"
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "And that was the day Nix realized that sometimes the most dangerous player in the room [beat] is the one holding the knitting needles."
+  }
+ ]
+}
