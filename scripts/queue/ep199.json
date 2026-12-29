@@ -1,0 +1,81 @@
+{
+ "title": "MY GRANDPA IS A SECRET PRO GAMER?! 🎮",
+ "topic": "family secrets",
+ "arc": "The Hidden Server",
+ "part": 14,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "FINALE: DADA IS THE GOAT",
+ "bg_hints": [
+  "satisfying neon glow",
+  "smooth camera pans",
+  "mechanical keyboard clicks"
+ ],
+ "lines": [
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "DADA IS THE ONE WHO CRUSHED ME IN THE NATIONAL FINALS AND TOOK MY GLOBAL RANKING?!"
+  },
+  {
+   "speaker": "dada",
+   "emotion": "smug",
+   "text": "Sit down, kid [beat] I’ve been grinding since the days of dial-up and those clunky floppy disks."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Wait, so all those expensive birthday gifts from 'Anonymous' were just your secret tournament winnings?"
+  },
+  {
+   "speaker": "rafiq",
+   "emotion": "shock",
+   "text": "I thought you were in here taking naps [beat] but you’ve been running a professional e-sports guild."
+  },
+  {
+   "speaker": "dada",
+   "emotion": "deadpan",
+   "text": "Napping is for the weak [beat] or for when my ping is too high to actually dominate the leaderboard."
+  },
+  {
+   "speaker": "lubna",
+   "emotion": "shock",
+   "text": "Dad, we were literally worried you were hiding a health problem [beat] not a liquid-cooled triple-monitor setup."
+  },
+  {
+   "speaker": "riku",
+   "emotion": "excited",
+   "text": "You’re actually the 'Old_Ghost'?! [beat] You literally told me to 'git gud' after you headshotted me last week!"
+  },
+  {
+   "speaker": "dada",
+   "emotion": "angry",
+   "text": "And I meant it [beat] your strategy is predictable and you rely far too much on your teammates to carry you."
+  },
+  {
+   "speaker": "tuli",
+   "emotion": "shock",
+   "text": "Wait, so that legendary gamer who donated ten thousand dollars to the local animal shelter was actually you?"
+  },
+  {
+   "speaker": "nix",
+   "emotion": "excited",
+   "text": "Everyone thought he was just a confused senior [beat] but he’s actually the undisputed king of the server."
+  },
+  {
+   "speaker": "nani",
+   "emotion": "smug",
+   "text": "I knew all along [beat] who do you think brings him his snacks so he doesn't lose his winning streak?"
+  },
+  {
+   "speaker": "dada",
+   "emotion": "deadpan",
+   "text": "Now get out of my office [beat] I have a world championship match starting in exactly five minutes."
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "Because in this house [beat] the WiFi doesn't belong to the kids, it belongs to the true GOAT."
+  }
+ ]
+}
