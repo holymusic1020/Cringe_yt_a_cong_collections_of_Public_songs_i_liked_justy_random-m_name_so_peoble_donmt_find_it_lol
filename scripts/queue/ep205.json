@@ -1,0 +1,85 @@
+{
+ "title": "GRANDPA’S SECRET SERVER REVEALED! 🖥️",
+ "topic": "The mystery of the basement server is finally solved.",
+ "arc": "The Hidden Server",
+ "part": 18,
+ "lang": "en",
+ "energy": "high",
+ "endcard": "FINALE: DADA IS THE BOSS",
+ "bg_hints": [
+  "working",
+  "satisfying"
+ ],
+ "lines": [
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Dada, you can't just sit there eating cookies while the entire house's [beat] digital life is crashing around us!"
+  },
+  {
+   "speaker": "dada",
+   "emotion": "smug",
+   "text": "Oh, relax Nix, I didn't spend forty years as a [beat] lead network architect just to be defeated by a simple buffer overflow."
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "Wait, you were an architect? You told us you were a [beat] professional bird-watcher in the eighties, you big liar!"
+  },
+  {
+   "speaker": "dada",
+   "emotion": "deadpan",
+   "text": "Bird-watching was my cover, you little gremlin, [beat] the server in the basement is actually the backbone of the whole neighborhood's fiber network."
+  },
+  {
+   "speaker": "tuli",
+   "emotion": "angry",
+   "text": "So you're the reason my livestream dropped exactly when I had [beat] ten thousand viewers watching my makeup tutorial?"
+  },
+  {
+   "speaker": "dada",
+   "emotion": "excited",
+   "text": "Exactly! I needed the bandwidth to finish my [beat] high-stakes online poker tournament without any lag from your glitter videos."
+  },
+  {
+   "speaker": "nani",
+   "emotion": "neutral",
+   "text": "Dada, stop teasing the children and show them [beat] the real reason you built that blinking metal box in the cellar."
+  },
+  {
+   "speaker": "dada",
+   "emotion": "smug",
+   "text": "Fine, fine. Look at the screen, boys. I didn't just build a server, [beat] I built a global archive of every recipe Nani has ever made."
+  },
+  {
+   "speaker": "nix",
+   "emotion": "shock",
+   "text": "Wait, so all that encryption and the biometric locks [beat] were just to protect a recipe for spicy lentil soup?"
+  },
+  {
+   "speaker": "dada",
+   "emotion": "deadpan",
+   "text": "That soup is worth millions, Nix. If Uncle Jamal got his [beat] greedy hands on the secret ingredient, we'd all be eating cardboard."
+  },
+  {
+   "speaker": "riku",
+   "emotion": "panic",
+   "text": "But the blackouts! The weird hacking signals! [beat] Was that all just you trying to figure out how to upload a JPEG?"
+  },
+  {
+   "speaker": "dada",
+   "emotion": "smug",
+   "text": "Digital security is a hobby, but family secrets are [beat] a legacy. Now, who wants to help me bypass the neighbor's firewall for some free Netflix?"
+  },
+  {
+   "speaker": "nani",
+   "emotion": "angry",
+   "text": "Dada! I told you we pay for our own movies [beat] like honest people, now get out of that chair and wash the dishes!"
+  },
+  {
+   "speaker": "narrator",
+   "emotion": "deadpan",
+   "text": "And that is how the world's most dangerous hacker [beat] was finally defeated by a sink full of dirty plates."
+  }
+ ]
+}
